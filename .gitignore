@@ -1,0 +1,21 @@
+/data
+/models
+.venv-catboost/
+
+# Ignore virtual environments (contains thousands of files)
+venv/
+env/
+.env/
+.venv/
+
+# Ignore datasets (too large for git)
+*.csv
+*.xlsx
+data/
+datasets/
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore compiled python files
+__pycache__/
