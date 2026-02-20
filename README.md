@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# Demand Forecasting — Store Sales (Favorita)
+# Demand Forecasting — Store Sales (Favorita - Ecuador)
 
 Time series forecasting project using the [Store Sales - Time Series Forecasting](https://www.kaggle.com/competitions/store-sales-time-series-forecasting) dataset from Kaggle. Predicts daily unit sales for Corporacion Favorita, an Ecuadorian grocery chain with 54 stores and 33 product families.
 
